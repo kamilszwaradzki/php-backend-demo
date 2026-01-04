@@ -8,13 +8,13 @@ A RESTful API for task management built with Laravel 10. Features user authentic
 
 ## Features
 
-- 🔐 User authentication with Laravel Sanctum
-- ✅ Complete task CRUD operations
-- 🛡️ Request validation and error handling
-- 🧪 Unit tests with PHPUnit
-- 🔄 Database migrations and seeders
-- 🌐 CORS support for frontend integration
-- 🐳 Docker ready
+- User authentication with Laravel Sanctum
+- Complete task CRUD operations
+- Request validation and error handling
+- Unit tests with PHPUnit
+- Database migrations and seeders
+- CORS support for frontend integration
+- Docker ready
 
 ## Prerequisites
 
