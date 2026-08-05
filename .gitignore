@@ -1,0 +1,7 @@
+/.env
+/.env.*
+!/.env.example
+/.phpunit.result.cache
+/.phpunit.cache
+/storage/*.key
+/storage/logs/*.log

@@ -3,6 +3,7 @@
 ![PHP](https://img.shields.io/badge/PHP-8.2-777BB4?logo=php)
 ![Laravel](https://img.shields.io/badge/Laravel-10-FF2D20?logo=laravel)
 ![License](https://img.shields.io/badge/License-MIT-blue)
+[![Tests](https://github.com/kamilszwaradzki/php-backend-demo/actions/workflows/tests.yml/badge.svg)](https://github.com/kamilszwaradzki/php-backend-demo/actions/workflows/tests.yml)
 
 A RESTful API for task management built with Laravel 10. Features user authentication, CRUD operations, validation, and comprehensive tests.
 
