@@ -30,7 +30,7 @@ jobs:
         run: php artisan key:generate
 
       - name: Use in-memory SQLite for tests
-        run: echo "DB_DATABASE=:memory:" >> .env
+        run: sed -i 's#^DB_DATABASE=.*#DB_DATABASE=:memory:#' .env
 
       - name: Run tests
         run: php artisan test
